@@ -50,7 +50,7 @@ docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
 
 - Save the project. You will be redirected to the Project homepage, click on **Build Now** button. The first build will be quite slow, but the next builds will be much faster.
 
-# Sending notification messages when the build trigger is called
+# Sending notifications when the build trigger is called
 
 # Installing Jenkins CI apps on slack
 
@@ -68,7 +68,7 @@ docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
 
 - Scroll down to the Token section, copy the text generated
 
-# installing slack plugin on Jenkins and integrate it to your project
+# installing slack plugin on Jenkins
 
 - Go to **Manage Jenkins** > **Manage Plugins**, find and install **Slack Notification Plugin**
 
