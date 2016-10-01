@@ -20,6 +20,8 @@ docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
 ```
 - Install the plugin of your needs (or simply try the default recommended plugins by Jenkins).
 
+- **Note**: by default, the jenkins homepage will be configured at [http://localhost:8080](http://localhost:8080). You can change it to your domain. The default webhook for Github is [http://localhost:8080/github-webhook/](http://localhost:8080/github-webhook/).
+
 # Assembling an Android Gradle project with Jenkins
 
 ## Configuring environment for Jenkins-Gradle
