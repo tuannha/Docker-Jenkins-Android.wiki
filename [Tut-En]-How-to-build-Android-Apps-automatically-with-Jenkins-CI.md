@@ -22,7 +22,7 @@ docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
 
 - **Note**: by default, the jenkins homepage will be configured at [http://localhost:8080](http://localhost:8080). You can change it to your domain. The default webhook for Github is [http://localhost:8080/github-webhook/](http://localhost:8080/github-webhook/).
 
-# Assembling an Android Gradle project with Jenkins
+# Assembling an Android project with Jenkins
 
 ## Configuring environment for Jenkins-Gradle
 
@@ -50,7 +50,7 @@ docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
 
 - Save the project. You will be redirected to the Project homepage, click on **Build Now** button. The first build will be quite slow, but the next builds will be much faster.
 
-# Sending notifications when the build trigger is called
+# Sending notifications when the trigger is called
 
 # Installing Jenkins CI apps on slack
 
