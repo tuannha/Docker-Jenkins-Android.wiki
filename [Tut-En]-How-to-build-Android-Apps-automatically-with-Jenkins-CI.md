@@ -52,7 +52,7 @@ docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
 
 # Sending notifications when the trigger is called
 
-# Installing Jenkins CI apps on slack
+## Installing Jenkins CI apps on slack
 
 - Open your slack page, go to **Apps & integrations** page. Find **Jenkins CI** app and install it
 
@@ -68,7 +68,7 @@ docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
 
 - Scroll down to the Token section, copy the text generated
 
-# installing slack plugin on Jenkins
+## installing slack plugin on Jenkins
 
 - Go to **Manage Jenkins** > **Manage Plugins**, find and install **Slack Notification Plugin**
 
